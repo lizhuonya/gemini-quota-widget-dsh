@@ -1,6 +1,9 @@
 {
   "name": "dsh-gemini-quota-widget",
-  "version": "0.1.0",
+  "version": "0.3.3",
+  "scripts": {
+    "check:version": "node build/check-version.mjs"
+  },
   "description": "DSH Web 界面右下角的 Gemini 猫娘额度挂件（移植自 gemini-quota-widget）：显示 5 小时 / 每周剩余额度，额度在挂件菜单里手动填写，存在 $DSH_HOME 里供网页端与桌面端共享",
   "keywords": [
     "dsh",

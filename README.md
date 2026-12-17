@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="MIT"/>
   <img src="https://img.shields.io/badge/DSH-Plugin-7953cf" alt="DSH Plugin"/>
-  <img src="https://img.shields.io/badge/version-0.1.0-blue" alt="version"/>
+  <img src="https://img.shields.io/badge/version-0.3.3-blue" alt="version"/>
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Web-green" alt="platform"/>
 </p>
 
