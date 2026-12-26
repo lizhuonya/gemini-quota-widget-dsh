@@ -1,6 +1,6 @@
 {
   "name": "dsh-gemini-quota-widget",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "scripts": {
     "check:version": "node build/check-version.mjs"
   },
